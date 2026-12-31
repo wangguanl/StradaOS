@@ -1,0 +1,205 @@
+--------- beginning of main
+I/StradaCaso( 2366): ID YJ6S-S1PN faro=false
+I/StradaCaso( 2366): temas de otro ID: Faro
+I/StradaCaso( 2366): aviso de temas en es: los dos ID=true
+I/StradaCaso( 2366): copia abierta: bien faro=false
+I/StradaCaso( 2366): temas de otro ID: Faro
+I/StradaCaso( 2366): aviso de temas en de: los dos ID=true
+I/StradaCaso( 2366): copia abierta: bien faro=false
+I/StradaCaso( 2366): textos en de: marcas=true Fertig! {} wird {1} Minuten lang getestet.
+I/StradaCaso( 2366): temas de otro ID: Faro
+I/StradaCaso( 2366): aviso de temas en ar: los dos ID=true
+I/StradaCaso( 2366): copia abierta: bien faro=false
+I/StradaCaso( 2366): textos en ar: marcas=true تم! تجربة {} لمدة {1} دقيقة.
+I/StradaCaso( 2366): temas de otro ID: Faro
+I/StradaCaso( 2366): aviso de temas en ja: los dos ID=true
+I/StradaCaso( 2366): copia abierta: bien faro=false
+I/StradaCaso( 2366): textos en ja: marcas=true 完了！{}を{1}分間お試しいただけます。
+I/StradaCaso( 2366): copia hecha en /storage/emulated/0/Android/data/com.stradaos.launcher.debug/files/StradaOS-backup-caso.json frágil=true
+I/StradaCaso( 2366): copia automática frágil=true
+I/StradaCaso( 2946): ID YJ6S-S1PN faro=false
+I/StradaPista( 2946): «Video del celular» — «Celular» · bt / Bluetooth · suena · carátula no
+I/StradaCaso( 2946): fuente elegida=com.falso.pantalla tarjeta=ms / ZLINK5 «Cancion de la pantalla»
+I/StradaPista( 2946): «Cancion de la pantalla» — «App de la pantalla» · ms / ZLINK5 · suena · carátula no
+I/StradaPista( 2946): «Cancion de la pantalla 2» — «App de la pantalla» · ms / ZLINK5 · pausa · carátula no
+I/StradaPista( 2946): «Video del celular» — «Celular» · bt / Bluetooth · suena · carátula no
+I/StradaPista( 2946): «Cancion de la pantalla» — «App de la pantalla» · ms / ZLINK5 · suena · carátula no
+I/StradaCaso( 2946): fuente elegida=auto tarjeta=ms / ZLINK5 «Cancion de la pantalla»
+I/StradaPista( 2946): «Video del celular» — «Celular» · bt / Bluetooth · suena · carátula no
+I/StradaCaso( 2946): gps encendido=true Satélites: 6 a la vista · 0 en uso señal hace 1 s
+I/StradaCaso( 2946): gps-ciclo terminado
+I/StradaCaso( 2946): gps encendido=true Satélites: 6 a la vista · 0 en uso señal hace 0 s
+I/StradaCaso( 2946): recorridos 0 tramos 0 puntos 0
+I/StradaCaso( 2946): gps-ciclo terminado
+I/StradaCaso( 2946): gps encendido=true Satélites: 6 a la vista · 0 en uso señal hace 0 s
+I/StradaCaso( 2946): gratis halo oferta=1 usada=false enprueba=null min=0 tema=halo activo=true
+I/StradaCaso( 4040): gratis halo oferta=1 usada=false enprueba=null min=0 tema=halo activo=false
+I/StradaCaso( 4040): gratis aurora oferta=1 usada=false enprueba=null min=0 tema=aurora activo=true
+I/StradaCaso( 4040): recorridos 0 tramos 0 puntos 0
+I/StradaCaso( 4040): recorrido ok: Vuelta de prueba | 26,8 mi · Puntos: 2 | vertices 148
+I/StradaCaso( 4040): recorridos 1 tramos 48 puntos 2
+I/StradaCaso( 4040): recorridos 1 tramos 88 puntos 2
+I/StradaCaso( 4040): recorrido ok: Vuelta de prueba | 13,2 mi · Puntos: 2 | vertices 77
+I/StradaCaso( 4040): recorrido ok: Mapa KMZ | 71,6 mi · Puntos: 1 | vertices 3
+I/StradaCaso( 4040): recorrido ok: r | 9,8 mi · Puntos: 1 | vertices 2
+I/StradaCaso( 4040): recorrido error: El archivo no tiene recorridos ni puntos
+I/StradaCaso( 4040): recorridos 4 tramos 79 puntos 6
+I/StradaCaso( 5209): recorridos 4 tramos 79 puntos 6
+I/StradaCaso( 5209): recorridos 0 tramos 0 puntos 0
+I/StradaCaso( 5209): gps encendido=true Satélites: 6 a la vista · 0 en uso señal hace 1 s
+I/StradaCaso( 5209): gps-ciclo terminado
+I/StradaCaso( 5209): gps encendido=true Satélites: 6 a la vista · 0 en uso señal hace 1 s
+I/StradaCaso( 5209): halo datos=viaje escaner=0 · Recorrido 0,0 mi
+I/StradaCaso( 5209): halo datos=motor escaner=2 · Batería 14,2 V
+I/StradaCaso( 5209): halo datos=motor escaner=0 · Batería — V
+I/StradaCaso( 5209): halo datos=viaje escaner=0 · Recorrido 0,0 mi
+I/StradaCaso( 5209): halo datos=motor escaner=0 · Batería — V
+I/StradaCaso( 5209): halo datos=viaje escaner=4 · Recorrido 0,0 mi
+I/StradaCaso( 5209): halo datos=motor escaner=2 · Batería 14,2 V
+I/StradaCaso( 5209): halo datos=ocultos escaner=2 ·  
+I/StradaCaso( 5209): halo datos=viaje escaner=0 · Recorrido 0,0 mi
+I/StradaCaso( 5209): licencia r=4
+I/StradaCaso( 5209): licencia r=2
+I/StradaCaso( 5209): licencia r=1
+I/StradaCaso( 5209): licencia r=2
+I/StradaCaso( 5209): Volumen de Android: 4/15 · fijo: no · último toque: − 5 → 4
+I/StradaCaso( 5209): Volumen de Android: 5/15 · fijo: no · último toque: + 4 → 5
+I/StradaCaso( 5209): licencia r=4
+I/StradaCaso( 5209): licencia r=4
+I/StradaCaso( 5209): licencia r=4
+I/StradaCaso( 6495): barra obd se ve x=128-811 fichas=0/4 hueco=116-824
+I/StradaCaso( 6495): barra obd se ve x=293-856 fichas=0/4 hueco=281-869
+I/StradaCaso( 6495): barra obd se ve x=350-864 fichas=0/4 hueco=338-877
+I/StradaCaso( 6495): barra obd se ve x=445-876 fichas=0/4 hueco=433-889
+I/StradaCaso( 6495): barra obd se ve x=414-818 fichas=0/4 hueco=402-831
+I/StradaCaso( 6495): barra obd se ve x=268-771 fichas=0/4 hueco=256-784
+I/StradaCaso( 6495): barra obd se ve x=268-871 fichas=0/4 hueco=256-884
+I/StradaCaso( 6495): barra obd se ve x=160-378 fichas=0/4 hueco=148-409
+I/StradaCaso( 6495): barra obd se ve x=12-316 fichas=0/4 hueco=0-342
+I/StradaCaso( 6495): barra obd escondida x=0-1 fichas=0/4 hueco=1048941-889
+I/StradaCaso( 6495): barra obd se ve x=86-811 fichas=0/4 hueco=74-824
+I/StradaCaso( 6495): barra obd se ve x=221-856 fichas=0/4 hueco=209-869
+I/StradaCaso( 6495): barra obd se ve x=384-864 fichas=0/4 hueco=372-877
+I/StradaCaso( 6495): barra obd se ve x=455-876 fichas=0/4 hueco=443-889
+I/StradaCaso( 6495): barra obd se ve x=396-811 fichas=0/4 hueco=384-824
+I/StradaCaso( 6495): barra obd se ve x=232-771 fichas=0/4 hueco=220-784
+I/StradaCaso( 6495): barra obd se ve x=232-871 fichas=0/4 hueco=220-884
+I/StradaCaso( 6495): barra obd se ve x=141-378 fichas=0/4 hueco=129-409
+I/StradaCaso( 6495): barra obd se ve x=12-316 fichas=0/4 hueco=0-342
+I/StradaCaso( 6495): barra obd se ve x=221-747 fichas=0/4 hueco=209-760
+I/StradaCaso( 7612): propio info · guardados=0 pausa=false rpm=1.940 rpm estado=vivo barra=[volt, coolant, cons, avg]
+I/StradaCaso( 7612): propio importar ok=4 escriben=0 malos=0 repetidos=0 encendidos=true
+I/StradaCaso( 7612): propio info · ATF=75 °C · TC=84 °C · Fuel=37,5 L · AdjAmb=14 °C · guardados=4 pausa=false rpm=3.434 rpm estado=vivo barra=[volt, coolant, cons, avg]
+I/StradaCaso( 7612): propio importar ok=0 escriben=0 malos=0 repetidos=4 encendidos=true
+I/StradaCaso( 7612): propio probar 7E1 21D9 = Prueba: 92,0 °C A=0 B=17 C=34 D=51 E=132 F=0 G=140 H=220 Respuesta: 00A 0:61D900112233 1:84008CDC000000
+I/StradaCaso( 7612): propio probar 7E1 21FF = El auto no tiene ese dato (lo rechazó) Respuesta: 7F2112
+I/StradaCaso( 7612): propio info · ATF=115 °C · TC=124 °C · Fuel=33,0 L · AdjAmb=14 °C · guardados=4 pausa=false rpm=1.912 rpm estado=vivo barra=[volt, own_fq3q9, own_ud0ss, own_1pan2]
+I/StradaCaso( 7612): propio viaje litros=0.74405 L/h=0,8 volt=11,6 alertas=[own_fq3q9 volt coolant coolant_rise ltft dtc_P0711]
+I/StradaCaso( 7612): propio info · ATF=— · TC=— · Fuel=— · AdjAmb=— · guardados=4 pausa=true rpm=1.829 rpm estado=vivo barra=[volt, own_fq3q9, own_ud0ss, own_1pan2]
+I/StradaCaso( 7612): propio info · ATF=84 °C!1 · TC=93 °C · Fuel=40,0 L · AdjAmb=14 °C · guardados=4 pausa=false rpm=3.009 rpm estado=vivo barra=[volt, own_fq3q9, own_ud0ss, own_1pan2]
+I/StradaCaso( 7612): propio info · ATF=— · TC=— · Fuel=— · AdjAmb=— · guardados=4 pausa=true rpm=2.073 rpm estado=vivo barra=[volt, own_fq3q9, own_ud0ss, own_1pan2]
+I/StradaCaso( 7612): propio info · ATF=86 °C!1 · TC=95 °C · Fuel=— · AdjAmb=— · guardados=4 pausa=false rpm=2.894 rpm estado=vivo barra=[volt, own_fq3q9, own_ud0ss, own_1pan2]
+I/StradaCaso( 7612): propio viaje litros=0.93016 L/h=1,8 volt=0,0 alertas=[]
+I/StradaCaso( 7612): propio viaje litros=1.01463 L/h=1,8 volt=11,2 alertas=[volt dtc_P0711]
+I/StradaCaso( 7612): propio viaje litros=1.02618 L/h=0,0 volt=14,1 alertas=[coolant_rise ltft volt dtc_P0711]
+I/StradaCaso( 7612): propio viaje litros=1.02618 L/h=0,0 volt=13,6 alertas=[coolant coolant_rise ltft volt dtc_P0711]
+I/StradaCaso( 7612): propio viaje litros=1.04076 L/h=1,8 volt=13,2 alertas=[coolant coolant_rise ltft volt dtc_P0711]
+I/StradaPista( 7612): «Desconocido» — «Unavailable» · ms / ZLINK5 · pausa · carátula no
+I/StradaPista( 7612): «null» — «null» · null / null · pausa · carátula no
+I/StradaCaso( 7612): gratis carbono oferta=1 usada=false enprueba=null min=0 tema= activo=false
+I/StradaCaso( 7612): gratis carbono oferta=0 usada=true enprueba=carbono min=20 tema=carbono activo=true
+I/StradaCaso( 9712): gratis carbono oferta=0 usada=true enprueba=carbono min=20 tema=carbono activo=true
+I/StradaCaso( 9712): gratis faro oferta=1 usada=false enprueba=carbono min=20 tema=carbono activo=true
+I/StradaCaso( 9712): gratis carbono oferta=0 usada=true enprueba=carbono min=0 tema=carbono activo=true
+I/StradaCaso( 9712): gratis mirage oferta=1 usada=false enprueba=carbono min=0 tema=carbono activo=true
+I/StradaCaso( 9712): gratis carbono oferta=0 usada=true enprueba=null min=0 tema= activo=false
+I/StradaCaso( 9712): gratis carbono oferta=0 usada=true enprueba=null min=0 tema= activo=false
+I/StradaCaso( 9712): gratis faro oferta=0 usada=false enprueba=null min=0 tema= activo=false
+I/StradaCaso( 9712): gratis cristal oferta=0 usada=true enprueba=cristal min=20 tema=cristal activo=true
+I/StradaCaso( 9712): gratis cristal oferta=0 usada=true enprueba=null min=0 tema= activo=false
+I/StradaCaso( 9712): gratis halo oferta=0 usada=true enprueba=halo min=20 tema=halo activo=true
+I/StradaCaso( 9712): gratis halo oferta=0 usada=true enprueba=null min=0 tema= activo=false
+I/StradaCaso( 9712): nombres apps=12 ms=8 aparte=false
+I/StradaCaso( 9712): nombres apps=12 ms=1506 aparte=true
+I/StradaCaso( 9712): nombres listos=12/12 aparte=false
+I/StradaCaso( 9712): nombres apps=12 ms=3 aparte=false
+I/StradaCaso( 9712): nombres apps=12 ms=3 aparte=false
+I/StradaCaso( 9712): wifi estado=2 ms=0
+I/StradaCaso( 9712): wifi estado=2 ms=0
+I/StradaVentana(10444): estado quiere=false abierta=false despejado=? arriba tareas= lista=false ocupado=true hueco=[419,24][1016,532] boton=no
+I/StradaVentana(10444): abrir com.android.settings en [419,24][1016,532]
+I/StradaVentana(10444): estado quiere=true abierta=true despejado=? tareas= lista=true ocupado=false hueco=[419,24][1016,532] boton=105,498
+I/StradaVentana(10444): pantalla completa (1)
+I/StradaVentana(10444): forzada: no funcionó
+I/StradaVentana(10444): marcas 24 y 26 (7 ms)
+I/StradaVentana(10444): tarea 25-25
+I/StradaVentana(10444): abrir com.android.settings en [419,24][1016,532]
+I/StradaVentana(10444): marcas 27 y 29 (19 ms)
+I/StradaVentana(10444): pantalla completa (1)
+I/StradaVentana(10444): estado quiere=true abierta=false despejado=? tareas=28-28,25-25 lista=true ocupado=false hueco=[419,24][1016,532] boton=105,498
+I/StradaVentana(10444): tarea 28-28,25-25
+I/StradaVentana(10444): abrir com.android.settings en [419,24][1016,532]
+I/StradaVentana(10444): marcas 30 y 32 (16 ms)
+I/StradaVentana(10444): pantalla completa (2)
+I/StradaVentana(10444): tarea 31-31,28-28,25-25
+I/StradaVentana(10444): estado quiere=false abierta=false despejado=? arriba tareas= lista=false ocupado=false hueco=[419,24][1016,532] boton=no
+I/StradaVentana(10937): forzada: no funcionó
+I/StradaVentana(10937): marcas 34 y 35 (6 ms)
+I/StradaVentana(11121): abrir com.android.settings en [419,24][1016,532]
+I/StradaVentana(11121): estado quiere=true abierta=true despejado=? arriba tareas=31-31,28-28,25-25 lista=true ocupado=false hueco=[419,24][1016,532] boton=86,479
+I/StradaVentana(11121): marcas 37 y 39 (4 ms)
+I/StradaVentana(11121): tarea 38-38,31-31,28-28,25-25
+I/StradaVentana(11121): la cerró el usuario
+I/StradaVentana(11121): abrir com.android.settings en [419,24][1016,532]
+I/StradaVentana(11121): estado quiere=true abierta=true despejado=? tareas=38-38,31-31,28-28,25-25 lista=true ocupado=false hueco=[419,24][1016,532] boton=105,498
+I/StradaVentana(11121): marcas 40 y 42 (49 ms)
+I/StradaVentana(11121): tarea 41-41,38-38,31-31,28-28,25-25
+I/StradaVentana(11121): abrir com.android.settings en [419,24][1016,532]
+I/StradaVentana(11121): marcas 43 y 45 (5 ms)
+I/StradaVentana(11121): tarea 44-44,41-41,38-38,31-31,28-28,25-25
+I/StradaVentana(11121): abrir com.android.settings en [419,24][1016,532]
+I/StradaVentana(11121): tarea 44-44,41-41,38-38,31-31,28-28,25-25
+I/StradaVentana(11121): abrir com.android.settings en [419,24][1016,532]
+I/StradaVentana(11121): escondida (por la esquina)
+I/StradaVentana(11121): tarea 44-44,41-41,38-38,31-31,28-28,25-25
+I/StradaVentana(11121): estado quiere=false abierta=false despejado=? arriba tareas= lista=false ocupado=false hueco=[419,24][1016,532] boton=no
+--------- beginning of main
+I/StradaVentana( 1382): estado quiere=false abierta=false despejado=? arriba tareas= lista=false ocupado=false hueco=[419,24][1016,532] boton=no
+I/StradaVentana( 1382): abrir com.android.deskclock en [419,24][1016,532]
+I/StradaVentana( 1382): estado quiere=true abierta=true despejado=? tareas= lista=true ocupado=false hueco=[419,24][1016,532] boton=105,498
+I/StradaVentana( 1382): marcas 47 y 49 (63 ms)
+I/StradaVentana( 1382): tarea 48-48
+I/StradaVentana( 1382): forzada: funciona
+I/StradaVentana( 1382): abrir com.android.deskclock en [419,24][1016,532]
+I/StradaVentana( 1382): escondida (por la esquina)
+I/StradaVentana( 1382): tarea 48-48
+I/StradaCaso( 1382): a los 8 s el cajón está abierto
+I/StradaVentana( 1382): abrir com.android.deskclock en [419,24][1016,532]
+I/StradaVentana( 1382): acomodar en [406,32][1016,532]
+I/StradaVentana( 1382): tarea 48-48
+I/StradaVentana( 1382): acomodar en [406,32][1016,532]
+I/StradaVentana( 1382): abrir com.android.deskclock en [406,32][1016,532]
+I/StradaVentana( 1382): escondida (por la esquina)
+I/StradaVentana( 1382): tarea 48-48
+I/StradaVentana( 1382): estado quiere=false abierta=false despejado=? arriba tareas= lista=false ocupado=false hueco=[406,32][1016,532] boton=no
+--------- beginning of main
+I/StradaVentana( 1382): estado quiere=false abierta=false despejado=? arriba tareas= lista=false ocupado=false hueco=[419,24][1016,532] boton=no
+I/StradaVentana( 1382): abrir com.android.deskclock en [419,24][1016,532]
+I/StradaVentana( 1382): estado quiere=true abierta=true despejado=? tareas= lista=true ocupado=false hueco=[419,24][1016,532] boton=105,498
+I/StradaVentana( 1382): marcas 47 y 49 (63 ms)
+I/StradaVentana( 1382): tarea 48-48
+I/StradaVentana( 1382): forzada: funciona
+I/StradaVentana( 1382): abrir com.android.deskclock en [419,24][1016,532]
+I/StradaVentana( 1382): escondida (por la esquina)
+I/StradaVentana( 1382): tarea 48-48
+I/StradaCaso( 1382): a los 8 s el cajón está abierto
+I/StradaVentana( 1382): abrir com.android.deskclock en [419,24][1016,532]
+I/StradaVentana( 1382): acomodar en [406,32][1016,532]
+I/StradaVentana( 1382): tarea 48-48
+I/StradaVentana( 1382): acomodar en [406,32][1016,532]
+I/StradaVentana( 1382): abrir com.android.deskclock en [406,32][1016,532]
+I/StradaVentana( 1382): escondida (por la esquina)
+I/StradaVentana( 1382): tarea 48-48
+I/StradaVentana( 1382): estado quiere=false abierta=false despejado=? arriba tareas= lista=false ocupado=false hueco=[406,32][1016,532] boton=no
+I/StradaCaso( 2190): licencia r=4
+I/StradaCaso( 2190): licencia r=1

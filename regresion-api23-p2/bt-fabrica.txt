@@ -1,0 +1,194 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.nforetek.bt: /tmp/bf-nfore.apk
+/tmp/bf-nfore.apk: 1 file pushed, 0 skipped. 288.6 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-nfore.apk
+Success
+BIEN | nfore ANTES (2.57.0): «Cancion_com_nforetek_bt»: no (debe ser: no) | tarjeta: «Canción de prueba» — «StradaOS» · null / Música · pausa · carátula sí
+BIEN | nfore ARREGLO, canción que ya sonaba: «Cancion_com_nforetek_bt»: si (debe ser: si) | tarjeta: «Cancion_com_nforetek_bt» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | nfore, botones: boton 14 boton 15 boton 13 boton 11 (debe ser: boton 14 boton 15 boton 13 boton 11)
+BIEN | nfore, canción nueva: «Otra_nfore»: si (debe ser: si) | tarjeta: «Otra_nfore» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | nfore, el celular se desconecta: «Otra_nfore»: no (debe ser: no) | tarjeta: «null» — «null» · null / null · pausa · carátula no
+BIEN | nfore, se vuelve a conectar: «Vuelve_nfore»: si (debe ser: si) | tarjeta: «Vuelve_nfore» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.goodocom.gocsdkfinal: /tmp/bf-goc.apk
+/tmp/bf-goc.apk: 1 file pushed, 0 skipped. 271.0 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-goc.apk
+Success
+BIEN | goc ANTES (2.57.0): «Cancion_com_goodocom_gocsdkfinal»: no (debe ser: no) | tarjeta: «null» — «null» · null / Música · pausa · carátula no
+BIEN | goc ARREGLO, canción que ya sonaba: «Cancion_com_goodocom_gocsdkfinal»: si (debe ser: si) | tarjeta: «Cancion_com_goodocom_gocsdkfinal» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | goc, botones: boton 12 boton 11 boton 9 boton 10 (debe ser: boton 12 boton 11 boton 9 boton 10)
+BIEN | goc, canción nueva: «Otra_goc»: si (debe ser: si) | tarjeta: «Otra_goc» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | goc, el celular se desconecta: «Otra_goc»: no (debe ser: no) | tarjeta: «null» — «null» · null / null · pausa · carátula no
+BIEN | goc, se vuelve a conectar: «Vuelve_goc»: si (debe ser: si) | tarjeta: «Vuelve_goc» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa android.microntek.mtcser: /tmp/bf-mtc.apk
+/tmp/bf-mtc.apk: 1 file pushed, 0 skipped. 299.6 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-mtc.apk
+Success
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.microntek.btmusic: /tmp/bf-mtc2.apk
+/tmp/bf-mtc2.apk: 1 file pushed, 0 skipped. 289.2 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-mtc2.apk
+Success
+BIEN | mtc ANTES (2.57.0): «Cancion_android_microntek_mtcser»: no (debe ser: no) | tarjeta: «null» — «null» · null / Música · pausa · carátula no
+BIEN | mtc ARREGLO, canción que ya sonaba: «Cancion_android_microntek_mtcser»: si (debe ser: si) | tarjeta: «Cancion_android_microntek_mtcser» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | mtc, botones: boton next boton btprev boton btplaypause boton btplaypause (debe ser: boton next boton btprev boton btplaypause boton btplaypause)
+BIEN | mtc, canción nueva: «Otra_mtc»: si (debe ser: si) | tarjeta: «Otra_mtc» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | mtc, el celular se desconecta: «Otra_mtc»: no (debe ser: no) | tarjeta: «null» — «null» · null / null · pausa · carátula no
+BIEN | mtc, se vuelve a conectar: «Vuelve_mtc»: si (debe ser: si) | tarjeta: «Vuelve_mtc» — «Artista_falso» · bt / Bluetooth · pausa · carátula no
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.car.service: /tmp/bf-cars.apk
+/tmp/bf-cars.apk: 1 file pushed, 0 skipped. 243.6 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-cars.apk
+Success
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.car.bt: /tmp/bf-cars2.apk
+/tmp/bf-cars2.apk: 1 file pushed, 0 skipped. 288.5 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-cars2.apk
+Success
+BIEN | cars ANTES (2.57.0): «Cancion_com_car_service»: no (debe ser: no) | tarjeta: «null» — «null» · null / Música · pausa · carátula no
+BIEN | cars ARREGLO, canción que ya sonaba: «Cancion_com_car_service»: si (debe ser: si) | tarjeta: «Cancion_com_car_service» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | cars, botones: boton bt.btavNext boton bt.btavPrev boton bt.btavPlayPause boton bt.btavPlayPause (debe ser: boton bt.btavNext boton bt.btavPrev boton bt.btavPlayPause boton bt.btavPlayPause)
+BIEN | cars, canción nueva: «Otra_cars»: si (debe ser: si) | tarjeta: «Otra_cars» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | cars, el celular se desconecta: «Otra_cars»: no (debe ser: no) | tarjeta: «null» — «null» · null / null · pausa · carátula no
+BIEN | cars, se vuelve a conectar: «Vuelve_cars»: si (debe ser: si) | tarjeta: «Vuelve_cars» — «Artista_falso» · bt / Bluetooth · pausa · carátula no
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.nforetek.bt: /tmp/bf-otra.apk
+/tmp/bf-otra.apk: 1 file pushed, 0 skipped. 221.0 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-otra.apk
+Success
+BIEN | nFore de otra versión: no se usa: «Cancion_com_nforetek_bt»: no (debe ser: no) | tarjeta: «null» — «null» · null / Música · pausa · carátula no
+BIEN | nFore de otra versión, botones: nada (debe ser: nada)
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.syu.ms: /tmp/bf-ms.apk
+/tmp/bf-ms.apk: 1 file pushed, 0 skipped. 240.2 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-ms.apk
+Success
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.syu.bt: /tmp/bf-sbt.apk
+/tmp/bf-sbt.apk: 1 file pushed, 0 skipped. 249.1 MB/s (16797 bytes in 0.000s)
+Performing Push Install
+	pkg: /data/local/tmp/bf-sbt.apk
+Success
+BIEN | #129 pitido con la radio: vuelve la radio, fuente al final: 1 (debe ser: 1)
+BIEN | #129 pitido con el Bluetooth: vuelve el Bluetooth, fuente al final: 3 (debe ser: 3)
+BIEN | #129 entra una llamada durante el pitido: no se toca, fuente al final: 2 (debe ser: 2)
+BIEN | #129 suena una app de Android: no se toca, fuente al final: 10 (debe ser: 10)
+BIEN | #127 canción por el launcher: «Cancion_FYT»: si (debe ser: si) | tarjeta: «Cancion_FYT» — «Artista_FYT» · bt / Bluetooth · suena · carátula no
+DATO | #127 ANTES (2.57.0): orden 2:1 (la orden va al módulo 2, que en esa pantalla no contesta)
+BIEN | #127 ARREGLO, botones: boton Next boton Prev boton PlayPause (debe ser: boton Next boton Prev boton PlayPause)
+--------- beginning of main
+--------- beginning of system
+12-31 03:56:34.611 11451 11451 I StradaBt: nFore: botón siguiente
+12-31 03:56:34.613 14470 14482 I BTFALSO : boton 14
+12-31 03:56:38.381 11451 11451 I StradaBt: nFore: botón anterior
+12-31 03:56:38.381 14470 14481 I BTFALSO : boton 15
+12-31 03:56:42.162 11451 11451 I StradaBt: nFore: botón play/pausa
+12-31 03:56:42.162 14470 14482 I BTFALSO : boton 13
+12-31 03:56:46.840 11451 11451 I StradaBt: nFore: botón play/pausa
+12-31 03:56:46.840 14470 14481 I BTFALSO : boton 11
+12-31 03:57:08.006 11451 11451 I StradaBt: celular conectado por Bluetooth
+12-31 03:58:02.193 14960 14971 I BTFALSO : boton 12
+12-31 03:58:02.193 14867 14867 I StradaBt: Goodocom: botón siguiente
+12-31 03:58:05.925 14867 14867 I StradaBt: Goodocom: botón anterior
+12-31 03:58:05.925 14960 14972 I BTFALSO : boton 11
+12-31 03:58:09.644 14867 14867 I StradaBt: Goodocom: botón play/pausa
+12-31 03:58:09.646 14960 14971 I BTFALSO : boton 9
+12-31 03:58:14.393 14960 14972 I BTFALSO : boton 10
+12-31 03:58:14.393 14867 14867 I StradaBt: Goodocom: botón play/pausa
+12-31 03:58:35.628 14867 14867 I StradaBt: celular conectado por Bluetooth
+12-31 03:59:32.807 15362 15362 I StradaBt: Microntek: botón siguiente
+12-31 03:59:32.807 15475 15475 I BTFALSO : boton next
+12-31 03:59:36.520 15362 15362 I StradaBt: Microntek: botón anterior
+12-31 03:59:36.522 15475 15475 I BTFALSO : boton btprev
+12-31 03:59:40.306 15362 15362 I StradaBt: Microntek: botón play/pausa
+12-31 03:59:40.307 15475 15475 I BTFALSO : boton btplaypause
+12-31 03:59:45.056 15362 15362 I StradaBt: Microntek: botón play/pausa
+12-31 03:59:45.056 15475 15475 I BTFALSO : boton btplaypause
+12-31 04:00:06.293 15362 15362 I StradaBt: celular conectado por Bluetooth
+12-31 04:00:45.390 16002 16014 I BTFALSO : se anoto a [bt.a2dpState, bt.playState, bt.id3Title, bt.id3Artist, bt.id3Album]
+12-31 04:01:02.747 16156 16156 I BTFALSO : == cars == 
+12-31 04:01:04.367 15875 15875 I StradaBt: CarService: botón siguiente
+12-31 04:01:04.368 16002 16013 I BTFALSO : boton bt.btavNext
+12-31 04:01:08.142 16002 16014 I BTFALSO : boton bt.btavPrev
+12-31 04:01:08.142 15875 15875 I StradaBt: CarService: botón anterior
+12-31 04:01:11.863 15875 15875 I StradaBt: CarService: botón play/pausa
+12-31 04:01:11.863 16002 16013 I BTFALSO : boton bt.btavPlayPause
+12-31 04:01:16.575 16002 16014 I BTFALSO : boton bt.btavPlayPause
+12-31 04:01:16.577 15875 15875 I StradaBt: CarService: botón play/pausa
+12-31 04:02:12.675 16580 16580 I BTFALSO : == otra == 
+12-31 04:02:48.305 16826 16826 I StradaFyt: conexión true
+12-31 04:02:48.328 16826 16826 I StradaFyt: módulo true
+12-31 04:02:48.329 16826 16837 I StradaFyt: fuente 1
+12-31 04:03:03.479 16826 16866 I StradaFyt: fuente 1
+12-31 04:03:05.784 16826 16866 I StradaFyt: fuente 1
+12-31 04:03:09.861 16826 16826 I StradaFyt: aviso con la fuente 1
+12-31 04:03:10.101 16826 16837 I StradaFyt: fuente 10
+12-31 04:03:11.524 16826 16826 I StradaFyt: se devuelve la fuente 1 (ahora 10)
+12-31 04:03:11.524 16804 16815 I BTFALSO : orden 0:0=1
+12-31 04:03:11.526 16826 16866 I StradaFyt: fuente 1
+12-31 04:03:17.684 16826 16866 I StradaFyt: fuente 3
+12-31 04:03:21.787 16826 16826 I StradaFyt: aviso con la fuente 3
+12-31 04:03:22.144 16826 16866 I StradaFyt: fuente 10
+12-31 04:03:23.453 16826 16826 I StradaFyt: se devuelve la fuente 3 (ahora 10)
+12-31 04:03:23.453 16804 16815 I BTFALSO : orden 0:0=3
+12-31 04:03:23.453 16826 16866 I StradaFyt: fuente 3
+12-31 04:03:29.681 16826 16866 I StradaFyt: fuente 1
+12-31 04:03:33.763 16826 16826 I StradaFyt: aviso con la fuente 1
+12-31 04:03:34.141 16826 16866 I StradaFyt: fuente 2
+12-31 04:03:41.706 16826 16838 I StradaFyt: fuente 10
+12-31 04:03:45.728 16826 16826 I StradaFyt: aviso con la fuente 10
+12-31 04:03:46.108 16826 16837 I StradaFyt: fuente 10
+12-31 04:04:02.241 17118 17118 I BTFALSO : == fytantes == 
+12-31 04:04:06.711 16804 16855 I BTFALSO : orden 2:1
+12-31 04:04:11.899 17206 17206 I BTFALSO : == fyt == 
+12-31 04:04:13.520 16826 16826 I StradaBt: FYT: botón siguiente
+12-31 04:04:13.526 17218 17218 I BTFALSO : boton Next
+12-31 04:04:17.315 17218 17218 I BTFALSO : boton Prev
+12-31 04:04:17.315 16826 16826 I StradaBt: FYT: botón anterior
+12-31 04:04:21.136 16826 16826 I StradaBt: FYT: botón play/pausa
+12-31 04:04:21.137 17218 17218 I BTFALSO : boton PlayPause
