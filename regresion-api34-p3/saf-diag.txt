@@ -1,0 +1,5 @@
+total 60
+-rw-rw---- 1 u0_a133 media_rw   568 2026-12-31 05:55 bluetooth.txt
+-rw-rw---- 1 u0_a133 media_rw  2065 2026-12-31 05:54 fallos.txt
+-rw-rw---- 1 u0_a133 media_rw 30128 2026-12-31 05:55 info.txt
+-rw-rw---- 1 u0_a133 media_rw  2914 2026-12-31 05:54 video.txt

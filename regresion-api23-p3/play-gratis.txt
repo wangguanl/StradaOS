@@ -1,0 +1,1 @@
+12-31 05:55:00.690  2656  2656 I StradaCaso: gratis faro oferta=0 usada=true enprueba=null min=2 tema=faro activo=true

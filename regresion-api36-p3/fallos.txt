@@ -1,0 +1,48 @@
+2026-12-31 05:26:49 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: conectado Celular de prueba (prueba) con control táctil
+
+2026-12-31 05:26:49 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: control táctil listo
+
+2026-12-31 05:26:49 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: giro normal
+
+2026-12-31 05:27:24 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: la pantalla no alcanza (prueba), se piden 24 cuadros por segundo
+
+2026-12-31 05:27:43 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: giro horizontal
+
+2026-12-31 05:27:50 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: giro normal
+
+2026-12-31 05:27:52 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: giro sin permiso en el celular
+
+2026-12-31 05:27:57 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: giro normal
+
+2026-12-31 05:27:59 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: la pantalla va al día, se suben a 30 cuadros por segundo
+
+2026-12-31 05:28:14 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: control táctil sin activar en el celular
+
+2026-12-31 05:28:22 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: control táctil no disponible en este celular
+
+2026-12-31 05:28:27 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: control táctil listo
+
+2026-12-31 05:33:07 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Link: fin de sesión java.io.EOFException
+
+2026-12-31 05:53:59 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+PRUEBA copia: ok=true error=null archivo=/storage/emulated/0/Download/StradaOS/StradaOS-backup-prueba.json encontradas=1 usb=[]
+
+2026-12-31 05:57:06 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Acceso bloqueado: java.lang.SecurityException: Permission Denial: starting Intent { flg=0x34000000 xflg=0x4 cmp=com.falso.fabrica/.InternaActivity } from ProcessRecord{f3526b6 3168:com.stradaos.launcher.debug/u0a216} (pid=3168, uid=10216) not exported from uid 10217
+
+2026-12-31 05:57:10 · v2.62.0-prueba · Android 16 (API 36) · Google sdk_gphone64_x86_64
+Acceso bloqueado: java.lang.SecurityException: Permission Denial: starting Intent { flg=0x34000000 xflg=0x4 cmp=com.falso.fabrica/.ConPermisoActivity } from ProcessRecord{f3526b6 3168:com.stradaos.launcher.debug/u0a216} (pid=3168, uid=10216) requires com.falso.fabrica.SOLO_FABRICA
+

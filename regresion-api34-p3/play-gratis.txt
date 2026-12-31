@@ -1,0 +1,1 @@
+12-31 05:51:47.294  2335  2335 I StradaCaso: gratis faro oferta=0 usada=true enprueba=null min=2 tema=faro activo=true

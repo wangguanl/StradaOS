@@ -1,0 +1,200 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.nforetek.bt: /tmp/bf-nfore.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 45 ms
+BIEN | nfore ANTES (2.57.0): «Cancion_com_nforetek_bt»: no (debe ser: no) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+NO VA EN PLAY | nfore ARREGLO, canción que ya sonaba: «Cancion_com_nforetek_bt»: no (debe ser: si) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+NO VA EN PLAY | nfore, botones: nada (debe ser: boton 14 boton 15 boton 13 boton 11)
+NO VA EN PLAY | nfore, canción nueva: «Otra_nfore»: no (debe ser: si) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+BIEN | nfore, el celular se desconecta: «Otra_nfore»: no (debe ser: no) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+NO VA EN PLAY | nfore, se vuelve a conectar: «Vuelve_nfore»: no (debe ser: si) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.goodocom.gocsdkfinal: /tmp/bf-goc.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 42 ms
+BIEN | goc ANTES (2.57.0): «Cancion_com_goodocom_gocsdkfinal»: no (debe ser: no) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+NO VA EN PLAY | goc ARREGLO, canción que ya sonaba: «Cancion_com_goodocom_gocsdkfinal»: no (debe ser: si) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+NO VA EN PLAY | goc, botones: nada (debe ser: boton 12 boton 11 boton 9 boton 10)
+NO VA EN PLAY | goc, canción nueva: «Otra_goc»: no (debe ser: si) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+BIEN | goc, el celular se desconecta: «Otra_goc»: no (debe ser: no) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+NO VA EN PLAY | goc, se vuelve a conectar: «Vuelve_goc»: no (debe ser: si) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.car.service: /tmp/bf-cars.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 56 ms
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.car.bt: /tmp/bf-cars2.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 48 ms
+BIEN | cars ANTES (2.57.0): «Cancion_com_car_service»: no (debe ser: no) | tarjeta: «Canción de prueba» — «StradaOS» · null / Bluetooth · pausa · carátula sí
+BIEN | cars ARREGLO, canción que ya sonaba: «Cancion_com_car_service»: si (debe ser: si) | tarjeta: «Cancion_com_car_service» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | cars, botones: boton bt.btavNext boton bt.btavPrev boton bt.btavPlayPause boton bt.btavPlayPause (debe ser: boton bt.btavNext boton bt.btavPrev boton bt.btavPlayPause boton bt.btavPlayPause)
+BIEN | cars, canción nueva: «Otra_cars»: si (debe ser: si) | tarjeta: «Otra_cars» — «Artista_falso» · bt / Bluetooth · suena · carátula no
+BIEN | cars, el celular se desconecta: «Otra_cars»: no (debe ser: no) | tarjeta: «null» — «null» · null / null · pausa · carátula no
+BIEN | cars, se vuelve a conectar: «Vuelve_cars»: si (debe ser: si) | tarjeta: «Vuelve_cars» — «Artista_falso» · bt / Bluetooth · pausa · carátula no
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.nforetek.bt: /tmp/bf-otra.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 65 ms
+BIEN | nFore de otra versión: no se usa: «Cancion_com_nforetek_bt»: no (debe ser: no) | tarjeta: «null» — «null» · null / null · pausa · carátula no
+BIEN | nFore de otra versión, botones: nada (debe ser: nada)
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.syu.ms: /tmp/bf-ms.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 79 ms
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+app falsa com.syu.bt: /tmp/bf-sbt.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 46 ms
+BIEN | #129 pitido con la radio: vuelve la radio, fuente al final: 1 (debe ser: 1)
+BIEN | #129 pitido con el Bluetooth: vuelve el Bluetooth, fuente al final: 3 (debe ser: 3)
+BIEN | #129 entra una llamada durante el pitido: no se toca, fuente al final: 2 (debe ser: 2)
+BIEN | #129 suena una app de Android: no se toca, fuente al final: 10 (debe ser: 10)
+BIEN | #127 canción por el launcher: «Cancion_FYT»: si (debe ser: si) | tarjeta: «Cancion_FYT» — «Artista_FYT» · bt / Bluetooth · suena · carátula no
+DATO | #127 ANTES (2.57.0): orden 2:1 (la orden va al módulo 2, que en esa pantalla no contesta)
+BIEN | #127 ARREGLO, botones: boton Next boton Prev boton PlayPause (debe ser: boton Next boton Prev boton PlayPause)
+--------- beginning of main
+12-31 05:23:08.976  2336  2336 I StradaBt: Al encender: ▶ a com.android.settings
+12-31 05:23:10.177  2336  2336 I StradaBt: Al encender: ▶ por tecla multimedia (com.android.settings no sonó con la primera)
+12-31 05:23:11.279  2336  2336 I StradaBt: Al encender: vuelta al inicio
+12-31 05:25:59.245  2336  2336 I StradaBt: Android Auto: Cancion de prueba
+12-31 05:28:15.948  2336  2336 I StradaBt: NWD: botón siguiente por el servicio del equipo
+12-31 05:28:19.295  2336  2336 I StradaBt: NWD: botón anterior por el servicio del equipo
+12-31 05:28:22.628  2336  2336 I StradaBt: NWD: botón play/pausa por el servicio del equipo
+12-31 05:29:37.538  2336  2336 I StradaBt: NWD: botón siguiente a la música de fábrica
+12-31 05:29:40.896  2336  2336 I StradaBt: NWD: botón anterior a la música de fábrica
+12-31 05:29:44.196  2336  2336 I StradaBt: NWD: botón play/pausa a la música de fábrica
+12-31 05:34:45.929  2336  2336 I StradaBt: TW: botón siguiente a com.falso.pantalla por sus controles
+12-31 05:34:47.944  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 1)
+12-31 05:34:49.265  2336  2336 I StradaBt: TW: botón anterior a com.falso.pantalla por sus controles
+12-31 05:34:51.266  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 1)
+12-31 05:34:52.546  2336  2336 I StradaBt: TW: botón play/pausa a com.falso.pantalla por sus controles
+12-31 05:34:54.566  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 1)
+12-31 05:34:55.918  2336  2336 I StradaBt: TW: botón play/pausa a com.falso.pantalla por sus controles
+12-31 05:34:57.919  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 1)
+12-31 05:35:10.644  2336  2336 I StradaBt: TW: botón siguiente: suena el Bluetooth de la TW (fuente bt / Bluetooth)
+12-31 05:35:10.645  2336  2336 I StradaBt: TW: la tarjeta mostraba bt / Bluetooth
+12-31 05:35:10.649  2336  2336 I StradaBt: TW: botón siguiente por el servicio del equipo
+12-31 05:35:23.996  2336  2336 I StradaBt: TW: botón siguiente a com.falso.pantalla por sus controles
+12-31 05:35:25.996  2336  2336 I StradaBt: TW: com.falso.pantalla no respondió en 2 s (camino 1)
+12-31 05:35:26.000  2336  2336 I StradaBt: TW: botón siguiente a com.falso.pantalla por la tecla a su sesión
+12-31 05:35:28.012  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 2)
+12-31 05:35:37.713  2336  2336 I StradaBt: TW: botón siguiente a com.falso.pantalla por la tecla a su sesión
+12-31 05:35:39.715  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 2)
+12-31 05:35:40.996  2336  2336 I StradaBt: TW: botón play/pausa a com.falso.pantalla por sus controles
+12-31 05:35:43.014  2336  2336 I StradaBt: TW: com.falso.pantalla no respondió en 2 s (camino 1)
+12-31 05:35:43.017  2336  2336 I StradaBt: TW: botón play/pausa a com.falso.pantalla por la tecla a su sesión
+12-31 05:35:45.028  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 2)
+12-31 05:35:52.857  2336  2336 I StradaBt: TW: botón siguiente a com.falso.pantalla por sus controles
+12-31 05:35:54.857  2336  2336 I StradaBt: TW: com.falso.pantalla no respondió en 2 s (camino 1)
+12-31 05:35:54.860  2336  2336 I StradaBt: TW: botón siguiente a com.falso.pantalla por la tecla a su sesión
+12-31 05:35:56.864  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 2)
+12-31 05:35:59.139  2336  2336 I StradaBt: TW: botón play/pausa a com.falso.pantalla por la tecla a su sesión
+12-31 05:36:01.140  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 2)
+12-31 05:36:04.530  2336  2336 I StradaBt: TW: botón play/pausa a com.falso.pantalla por la tecla a su sesión
+12-31 05:36:06.545  2336  2336 I StradaBt: TW: com.falso.pantalla respondió (camino 2)
+12-31 05:36:15.646  2336  2336 I StradaBt: TW: botón siguiente: camino de antes (fuente bt / Bluetooth)
+12-31 05:36:15.647  2336  2336 I StradaBt: TW: la tarjeta mostraba bt / Bluetooth
+12-31 05:36:15.647  2336  2336 I StradaBt: TW: botón siguiente por el servicio del equipo
+12-31 05:37:16.509  7533  7533 I StradaBt: TW: botón play/pausa: suena el Bluetooth de la TW (fuente bt / Bluetooth)
+12-31 05:37:16.510  7533  7533 I StradaBt: TW: la tarjeta mostraba bt / Bluetooth
+12-31 05:37:16.511  7533  7533 I StradaBt: TW: botón play/pausa por el servicio del equipo
+12-31 05:37:24.225  7533  7533 I StradaBt: TW: botón siguiente: ninguna app de la pantalla sonando (fuente bt / Bluetooth)
+12-31 05:37:24.226  7533  7533 I StradaBt: TW: la tarjeta mostraba bt / Bluetooth
+12-31 05:37:24.226  7533  7533 I StradaBt: TW: botón siguiente por el servicio del equipo
+12-31 05:37:27.564  7533  7533 I StradaBt: TW: botón anterior: ninguna app de la pantalla sonando (fuente bt / Bluetooth)
+12-31 05:37:27.566  7533  7533 I StradaBt: TW: la tarjeta mostraba bt / Bluetooth
+12-31 05:37:27.567  7533  7533 I StradaBt: TW: botón anterior por el servicio del equipo
+12-31 05:48:35.610 10246 10246 I BTFALSO : == nfore ==
+12-31 05:49:54.086 10577 10577 I BTFALSO : == goc ==
+12-31 05:50:59.778 10788 10806 I BTFALSO : se anoto a [bt.a2dpState, bt.playState, bt.id3Title, bt.id3Artist, bt.id3Album]
+12-31 05:51:15.811 10902 10902 I BTFALSO : == cars ==
+12-31 05:51:17.379  8146  8146 I StradaBt: CarService: botón siguiente
+12-31 05:51:17.379 10788 10806 I BTFALSO : boton bt.btavNext
+12-31 05:51:20.650  8146  8146 I StradaBt: CarService: botón anterior
+12-31 05:51:20.651 10788 10806 I BTFALSO : boton bt.btavPrev
+12-31 05:51:23.915  8146  8146 I StradaBt: CarService: botón play/pausa
+12-31 05:51:23.916 10788 10806 I BTFALSO : boton bt.btavPlayPause
+12-31 05:51:28.279  8146  8146 I StradaBt: CarService: botón play/pausa
+12-31 05:51:28.287 10788 10806 I BTFALSO : boton bt.btavPlayPause
+12-31 05:52:18.408 11278 11278 I BTFALSO : == otra ==
+12-31 05:52:50.623 11432 11432 I StradaFyt: conexión true
+12-31 05:52:50.785 11432 11432 I StradaFyt: módulo true
+12-31 05:52:50.786 11432 11447 I StradaFyt: fuente 1
+12-31 05:53:05.402 11432 11447 I StradaFyt: fuente 1
+12-31 05:53:07.442 11432 11447 I StradaFyt: fuente 1
+12-31 05:53:11.030 11432 11432 I StradaFyt: aviso con la fuente 1
+12-31 05:53:11.187 11432 11445 I StradaFyt: fuente 10
+12-31 05:53:12.691 11432 11432 I StradaFyt: se devuelve la fuente 1 (ahora 10)
+12-31 05:53:12.691 11397 11468 I BTFALSO : orden 0:0=1
+12-31 05:53:12.691 11432 11445 I StradaFyt: fuente 1
+12-31 05:53:18.262 11432 11446 I StradaFyt: fuente 3
+12-31 05:53:21.931 11432 11432 I StradaFyt: aviso con la fuente 3
+12-31 05:53:21.981 11432 11445 I StradaFyt: fuente 10
+12-31 05:53:23.591 11432 11432 I StradaFyt: se devuelve la fuente 3 (ahora 10)
+12-31 05:53:23.592 11397 11468 I BTFALSO : orden 0:0=3
+12-31 05:53:23.592 11432 11446 I StradaFyt: fuente 3
+12-31 05:53:29.091 11432 11445 I StradaFyt: fuente 1
+12-31 05:53:32.679 11432 11432 I StradaFyt: aviso con la fuente 1
+12-31 05:53:32.887 11432 11445 I StradaFyt: fuente 2
+12-31 05:53:39.971 11432 11447 I StradaFyt: fuente 10
+12-31 05:53:43.535 11432 11432 I StradaFyt: aviso con la fuente 10
+12-31 05:53:43.819 11432 11616 I StradaFyt: fuente 10
+12-31 05:53:58.467 11699 11699 I BTFALSO : == fytantes ==
+12-31 05:54:02.300 11397 11468 I BTFALSO : orden 2:1
+12-31 05:54:06.590 11756 11756 I BTFALSO : == fyt ==
+12-31 05:54:08.142 11432 11432 I StradaBt: FYT: botón siguiente
+12-31 05:54:08.186 11764 11764 I BTFALSO : boton Next
+12-31 05:54:11.513 11432 11432 I StradaBt: FYT: botón anterior
+12-31 05:54:11.513 11764 11764 I BTFALSO : boton Prev
+12-31 05:54:14.922 11432 11432 I StradaBt: FYT: botón play/pausa
+12-31 05:54:14.922 11764 11764 I BTFALSO : boton PlayPause
